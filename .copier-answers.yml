@@ -1,0 +1,17 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.1.0-1-g9ef8ad5
+_src_path: /Users/tsta0015/Programming/python-template
+author_email: tomdstanton@gmail.com
+author_name: Tom Stanton
+author_orcid: https://orcid.org/0000-0002-8898-4432
+cli_mode: none
+description: Interactive 3D protein structure AnyWidget and standalone HTML viewer
+    mapping alleles, frameshifts, and site annotations onto PDB/mmCIF models.
+github_owner: tomdstanton
+license: GPL-3.0-only
+local_sibling_sources: false
+module_name: structview
+package_name: structview
+project_name: structview
+repo_name: structview
+use_baclib: false
